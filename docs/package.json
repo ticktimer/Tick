@@ -10,20 +10,20 @@
     "postinstall": "nuxt prepare"
   },
   "dependencies": {
-    "@nuxt/content": "^3.16.1",
-    "@nuxt/ui": "^4.11.2",
+    "@nuxt/content": "^3.16.2",
+    "@nuxt/ui": "^4.12.0",
     "@nuxtjs/seo": "^5.3.16",
     "@resvg/resvg-js": "^2.6.2",
-    "better-sqlite3": "^13.0.3",
-    "nuxt": "^4.5.2",
-    "satori": "^0.33.5",
+    "better-sqlite3": "^13.1.1",
+    "nuxt": "^4.6.4",
+    "satori": "^0.63.2",
     "vue": "^3.5.43",
     "vue-router": "^5.3.1"
   },
   "devDependencies": {
-    "@iconify-json/lucide": "^1.2.136",
-    "@iconify-json/simple-icons": "^1.2.97",
+    "@iconify-json/lucide": "^1.2.154",
+    "@iconify-json/simple-icons": "^1.2.102",
     "typescript": "~5.9.2",
-    "vue-tsc": "^3.3.11"
+    "vue-tsc": "^3.3.14"
   }
 }
